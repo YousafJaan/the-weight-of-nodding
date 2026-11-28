@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>The Weight of Nodding - Anam Sajjad</title>
   <meta name="description" content="A Political Scientist's Two-Year Chronicle of Hostel Life, Institutional Silence, and the Cost of Agreement by Anam Sajjad, BZU Multan.">
+  <meta name="author" content="Anam Sajjad">
+  <link rel="canonical" href="https://yousafjaan.github.io/the-weight-of-nodding/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231B365D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='7' fill='none' stroke='%23C9A44C' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='bold' fill='%23F7F2E6'%3EW%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="book">
+  <meta property="og:title" content="The Weight of Nodding - Anam Sajjad">
+  <meta property="og:description" content="A Political Scientist's Two-Year Chronicle of Hostel Life, Institutional Silence, and the Cost of Agreement (18 Chapters, Definitive Expanded Edition).">
+  <meta property="og:url" content="https://yousafjaan.github.io/the-weight-of-nodding/">
+  <meta property="og:image" content="https://yousafjaan.github.io/the-weight-of-nodding/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Weight of Nodding - Anam Sajjad">
+  <meta name="twitter:description" content="A Political Scientist's Two-Year Chronicle of Hostel Life, Institutional Silence, and the Cost of Agreement by Anam Sajjad, BZU Multan.">
+  <meta name="twitter:image" content="https://yousafjaan.github.io/the-weight-of-nodding/og-cover.jpg">
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +43,7 @@
 
     <div class="header-right">
       <!-- Switch to English Novel -->
-      <a href="novel-en/" class="icon-btn" style="text-decoration:none; background:rgba(19,75,130,0.12); color:#134b82; font-weight:700; padding:6px 14px; border-radius:20px; font-family:'Plus Jakarta Sans',sans-serif; font-size:13px; display:inline-flex; align-items:center; gap:6px; border:1px solid #134b82;" title="Read English Novel : Rija (A Daughter's True Memoir)">
+      <a href="novel-en/" class="icon-btn" style="text-decoration:none; background:rgba(19,75,130,0.12); color:#134b82; font-weight:700; padding:6px 14px; border-radius:20px; font-family:'Plus Jakarta Sans',sans-serif; font-size:13px; display:inline-flex; align-items:center; gap:6px; border:1px solid #134b82;" title="Read English Novel: Rija (A Daughter's True Memoir)">
         <span>English Novel: Rija</span>
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
       </a>
@@ -100,7 +112,11 @@
       <div class="download-links">
         <a href="The_Weight_of_Nodding_Expanded_Edition.pdf" download class="dl-btn">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          Print PDF (236 Pages)
+          <span id="pdf-dl-label">Print PDF (238 Pages)</span>
+        </a>
+        <a href="The_Weight_of_Nodding_Expanded_Edition.epub" download class="dl-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          EPUB eBook (.epub)
         </a>
         <a href="The_Weight_of_Nodding_Expanded_Edition.docx" download class="dl-btn">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
@@ -145,15 +161,15 @@
       <div class="about-meta-grid">
         <div class="meta-item">
           <span class="meta-label">Length</span>
-          <span class="meta-val">56,087 Words</span>
+          <span class="meta-val" id="meta-total-words">56,536 Words</span>
         </div>
         <div class="meta-item">
           <span class="meta-label">Print Pages</span>
-          <span class="meta-val">236 Pages (6x9 Trade)</span>
+          <span class="meta-val" id="meta-total-pages">238 Pages (6x9 Trade)</span>
         </div>
         <div class="meta-item">
           <span class="meta-label">Chapters</span>
-          <span class="meta-val">18 Chapters</span>
+          <span class="meta-val" id="meta-total-chapters">18 Chapters</span>
         </div>
         <div class="meta-item">
           <span class="meta-label">Published</span>
@@ -168,7 +184,7 @@
     <div class="drawer-header">
       <div class="drawer-header-title">
         <h3>Table of Contents</h3>
-        <span class="drawer-sub">18 Chapters · 56,087 Words</span>
+        <span class="drawer-sub" id="drawer-sub-stats">18 Chapters · 56,536 Words</span>
       </div>
       <button id="close-drawer-btn" class="icon-btn" aria-label="Close Drawer">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
@@ -207,11 +223,11 @@
       <!-- Chapter Header Card -->
       <div class="chapter-hero">
         <div class="hero-badge" id="chapter-part-label">PROLOGUE</div>
-        <h1 class="hero-title" id="chapter-main-title">The Cost of the Reflex</h1>
+        <h1 class="hero-title" id="chapter-main-title">The Anatomy of the Reflex</h1>
         <div class="hero-meta">
-          <span class="read-time-pill" id="chapter-read-time">12 min read</span>
+          <span class="read-time-pill" id="chapter-read-time">17 min read</span>
           <span class="meta-dot">·</span>
-          <span class="words-pill" id="chapter-words-count">2,775 words</span>
+          <span class="words-pill" id="chapter-words-count">3,808 words</span>
         </div>
         <div class="hero-divider">❖</div>
       </div>

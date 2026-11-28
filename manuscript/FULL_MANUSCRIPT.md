@@ -3,19 +3,19 @@
 
 **By Anam Sajjad** 
 *Department of Political Science, Bahauddin Zakariya University (BZU), Multan, Pakistan* 
-*Lead Author & Empirical Researcher: Pakistan Is Not Poor, It Is Poorly Managed (CERN Zenodo DOI: 10.5281/zenodo.24054373)* 
+*Lead Author & Empirical Researcher: Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation of Energy, Water, and Demographics in Pakistan (CERN Zenodo DOI: 10.5281/zenodo.24054373)* 
 *ORCID: 0009-0004-6169-1703 | Email: anoom994@gmail.com*
 
 ---
 
 ### Copyright & Publication Notice
 **The Weight of Nodding: A Political Scientist's Two-Year Chronicle of Hostel Life, Institutional Silence, and the Cost of Agreement** 
-Copyright (c) 2024-2026 by Anam Sajjad. All rights reserved. 
+Copyright © 2024-2026 by Anam Sajjad. All rights reserved. 
 Definitive Expanded Edition: November 2026. Published in Multan and Islamabad, Pakistan. 
 Academic Affiliation: Department of Political Science, Bahauddin Zakariya University, Bosan Road, Multan 60800, Punjab, Pakistan. 
-Author Correspondence: `anoom994@gmail.com` | ORCID: `0009-0004-6169-1703` 
+Author Correspondence: anoom994@gmail.com | ORCID: 0009-0004-6169-1703 | Official Portfolio: https://yousafjaan.github.io/anam-sajjad-research/ 
 Co-Authored Empirical Research: 
-Sajjad, A., & Yousaf. (2024). *Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation of Energy, Water, and Demographics in Pakistan*. CERN Zenodo. DOI: `10.5281/zenodo.24054373`.
+Sajjad, A., & Yousaf, M. (2026). *Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation of Energy, Water, and Demographics in Pakistan*. CERN Zenodo. DOI: 10.5281/zenodo.24054373.
 
 All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means, including photocopying, recording, or other electronic or mechanical methods, without the prior written permission of the author, except in the case of brief quotations embodied in critical reviews, scholarly dissertations, and certain other noncommercial uses permitted by copyright law.
 
@@ -23,16 +23,17 @@ All rights reserved. No part of this publication may be reproduced, distributed,
 
 ### Dedication
 *To the young women of Southern Punjab,* 
-*who drag heavy green tin trunks across the burning gravel of Bosan Road;* 
+*who drag heavy green tin trunks across the burning gravel of Bosan Road;*
 
-*To my seven sisters of Room 42: Aqsa, Anza, Saba, Momina, Sidra, Iqra, and Palwasha,* 
-*who proved that when women stand together in the dark, no iron gate can hold them;* 
+*To my seven sisters of Room 42:* 
+*Aqsa, Anza, Saba, Momina, Sidra, Iqra, and Palwasha,* 
+*who proved that when women stand together in the dark, no iron gate can hold them;*
 
 *To Yousaf and the team at Quick Services and Workx,* 
-*who taught me that verified arithmetic is the ultimate weapon against institutional decay;* 
+*who taught me that verified arithmetic is the ultimate weapon against institutional decay;*
 
 *And to my father,* 
-*who worked thirty-four years with ink-stained hands in government offices so his daughter could enter the doors of higher education:* 
+*who worked thirty-four years with ink-stained hands in government offices so his daughter could enter the doors of higher education:*
 
 *This book is your mirror.* 
 *Keep your head high. We will never nod again.*
@@ -52,11 +53,11 @@ The human body is not built to carry the burden of continuous lying. When your m
 
 This book is the record of what happened when the nodding stopped.
 
-It chronicles two years inside Amna Hall, our battles over sulfur bore water, food cartels, curfew registers, and campus tear gas. It documents how seven girls in a twelve-by-fourteen room formed an unbreakable garrison of mutual defense, how we rescued our sister Sidra from a forced marriage using an artist case and a Metro bus ticket, and how we rejected the commercial 5,000-rupee plagiarized thesis mills to produce an internationally indexed empirical study on sovereign circular debt.
+It chronicles two years inside Amna Hall, our battles over sulfur bore water, food cartels, curfew registers, and campus tear gas. It documents how seven girls in a twelve-by-fourteen room formed an unbreakable garrison of mutual defense, how we rescued our sister Sidra from a forced marriage using an artist case and a Metro bus ticket, and how we rejected the commercial 5,000-rupee plagiarized thesis mills to produce an internationally indexed empirical study on sovereign debt and governance.
 
-As of 2026, I remain a student at Bahauddin Zakariya University. But I no longer walk Bosan Road with lowered eyes.
+As of 2026, I walk Bosan Road as a scholar who no longer lowers her eyes.
 
-Every chapter of this volume concludes with **The Strategist's Margin: Tactical Protocols for Daring Women**: the operational rules of power, institutional game theory, legal self-defense, and psychological boundary enforcement that every young woman needs to survive and dominate behind institutional enemy lines.
+Every chapter of this volume concludes with **The Strategist's Margin: Tactical Protocols for Daring Women**: the operational rules of power, institutional game theory, legal self-defense, and psychological boundary enforcement that every young woman needs to survive and prevail behind institutional enemy lines.
 
 Do not let them buy your peace with your own silence.
 
@@ -66,27 +67,26 @@ Do not let them buy your peace with your own silence.
 ---
 
 ### Table of Contents
-- **Prologue: The Cost of the Reflex** (Seminar Room 4 and the Muscle in the Neck)
-- **Chapter 1: The February Midnight (Room 42)** (The Immersion Rod and the First Page)
-- **Chapter 2: The Red Line on Bosan Road** (The Elevated Metro Bus and the Father's Manual)
-- **Chapter 3: Behind the Green Iron Gates** (Amna Hall, Razor Wire, and Maasi Sakina)
-- **Chapter 4: The Currency of Sifarish (Allotment)** (Room 42 over the Open Sewer)
-- **Chapter 5: The Circle of Seven (Room 42 Secrets)** (Aqsa, Anza, Saba, Momina, Sidra, Iqra, Palwasha)
-- **Chapter 6: Khara Paani (The Saline Water)** (Sulfur Borewells and Chemical Forensics)
-- **Chapter 7: The Mess Token and the Midnight Ration** (Haji Manzoor's Cartel and the Sovereign Kitchen)
-- **Chapter 8: The Metro Encounter (Meeting Yousaf)** (The Storm, Workx, and Quick Services)
-- **Chapter 9: The Curfew Slip and the Father's Honor** (Sidra's Extraction and the High Court Injunction)
-- **Chapter 10: The Photostat Archives (Chacha Asghar's Den)** (The Industry of Manufactured Illiteracy)
-- **Chapter 11: The Strike, The Tear Gas, and The Suspended Metro** (The Four-Day Siege)
-- **Chapter 12: The 48-Degree Summer & Rooftop Secrets** (Breaking Padlocks and Slicing Mangoes)
-- **Chapter 13: The Breakdown (The Unknown Disease & Nishtar Wards)** (When the Body Refuses to Subsidize Silence)
-- **Chapter 14: The One-Year Drop (The Forge of Solitude)** (Weaponizing the Unscheduled Sabbatical)
-- **Chapter 15: The Thesis Monopoly vs. The Empirical Truth** (Auditing the Sovereign Ledger)
-- **Chapter 16: The Breakthrough Paper (Pakistan Is Not Poor, It Is Poorly Managed)** (The CERN Zenodo Defense)
-- **Chapter 17: Walking Bosan Road in 2026 (The Unbowed Head)** (The Sovereign Woman's Creed)
+- **Prologue: The Anatomy of the Reflex**
+- **Chapter 1: The February Midnight: The Architecture of Survival**
+- **Chapter 2: The Red Line on Bosan Road: Public Transit and Female Mobility**
+- **Chapter 3: Behind the Green Iron Gates: Panoptic Surveillance and Amna Hall**
+- **Chapter 4: The Currency of Sifarish: Patronage Networks and Allotment over the Nullah**
+- **Chapter 5: The Circle of Seven: The Micro-Sociology of Room 42 and Strategic Sisterhood**
+- **Chapter 6: Khara Paani: Chemical Extraction, Saline Water, and Institutional Gaslighting**
+- **Chapter 7: The Mess Token Economy: Haji Manzoor and the Closed Extraction Racket**
+- **Chapter 8: The Metro Corridor Encounter: Systems Engineering, Yousaf, and Enterprise Agility**
+- **Chapter 9: The Curfew Slip and Hostage Dynamics: Sidra's Strategic Extraction**
+- **Chapter 10: The Photostat Archives: Chacha Asghar and the Shadow Information Monopolies**
+- **Chapter 11: The Strike, The Tear Gas, and The Suspended Metro: Mass Agitation and Sovereign Power**
+- **Chapter 12: Thermal Warfare and The 48-Degree Summer: Rooftop Secrets and Emotional Pressure**
+- **Chapter 13: The Somatization of Deference: The Physical Breakdown and Nishtar Wards**
+- **Chapter 14: The One-Year Drop: Strategic Retreat and the Intellectual Forge of Solitude**
+- **Chapter 15: The Thesis Monopoly: Dismantling Academic Gatekeepers**
+- **Chapter 16: The Breakthrough Paper: Pakistan Is Not Poor, It Is Poorly Managed**
+- **Chapter 17: Walking Bosan Road in 2026: The Unbowed Head and The Autonomous Future**
 
 ---
-
 
 
 ---
@@ -281,7 +281,6 @@ To break the reflex of nodding is to reject this double burden entirely. It requ
 - Evaluate every tactical confrontation against your multi-year educational and professional objectives; do not squander capital on trivial disputes.
 - Choose your terrain of engagement with ruthless discipline; only fight battles where victory expands your operational sovereignty.
 - Remember that the ultimate metric of success is permanent intellectual and economic independence.
-
 
 
 ---
@@ -479,7 +478,6 @@ By transforming Room 42 into an autonomous engineering station, Sara, Anza, and 
 - Recognize that physical discomfort, poor nutrition, and chronic cold are structural tools used to deplete your intellectual bandwidth.
 - Prioritize your physical health and thermal comfort as strategic imperatives; you cannot fight institutional battles with an exhausted nervous system.
 - Ruthlessly eliminate trivial drama from your personal space; preserve your vital energy for academic, professional, and strategic breakthroughs.
-
 
 
 ---
@@ -681,7 +679,6 @@ When female scholars stood shoulder-to-shoulder in the aisle and cited statutory
 - Recognize that every physical journey is a rehearsal for intellectual sovereignty; command your space on the street, and you will command your space in the boardroom.
 
 
-
 ---
 
 # Chapter 3: Behind the Green Iron Gates: Panoptic Surveillance and Amna Hall
@@ -844,7 +841,7 @@ This administrative overreach was sustained through the complicity of the judici
 
 When parents enrolled their daughters in public universities, the administration required them to sign an adhesion contract: an unnegotiable legal waiver granting the university *in loco parentis* (in place of a parent) authority over the student's personal conduct and mobility.
 
-In constitutional law, an adhesion contract that forces a citizen to surrender their fundamental fundamental rights is legally void (*void ab initio*). Yet because poor rural families lacked the financial and legal resources to challenge the university in the High Court, the administration operated with absolute impunity.
+In constitutional law, an adhesion contract that forces a citizen to surrender their fundamental rights is legally void (*void ab initio*). Yet because poor rural families lacked the financial and legal resources to challenge the university in the High Court, the administration operated with absolute impunity.
 
 In Room 42, we recognized that the green gate was not a legal boundary; it was a paper tiger that derived its power entirely from the ignorance and isolation of the student body. By bringing High Court attorneys onto the campus during Sidra's extraction, we forced the administration to confront its own constitutional illegality, proving that the moment the light of real jurisprudence enters the room, administrative tyranny collapses in panic.
 
@@ -869,7 +866,6 @@ In Room 42, we recognized that the green gate was not a legal boundary; it was a
 - Monitor your psychological state for symptoms of apathy, fatalism, and chronic deference; recognize these feelings as structural outputs of an abusive environment.
 - Celebrate small, disciplined acts of everyday resistance; prove to yourself daily that your agency produces measurable results.
 - Never confuse physical containment with intellectual defeat; the walls around you are temporary, but the mental fortitude you cultivate within them is permanent.
-
 
 
 ---
@@ -1080,7 +1076,6 @@ We proved that you do not defeat corruption by complaining about its immorality;
 - When you secure a position of stability, use it to anchor and protect other vulnerable scholars who lack the technical means to defend themselves.
 
 
-
 ---
 
 # Chapter 5: The Circle of Seven: The Micro-Sociology of Room 42 and Strategic Sisterhood
@@ -1270,7 +1265,6 @@ We had built an unshakeable fortress of the mind.
 - Build non-negotiable rituals of collective joy, laughter, and decompression into your operational calendar; humor is an essential armor against despair.
 - Claim public space together; walk the streets, share meals, and inhabit your city with unapologetic presence and collective dignity.
 - Remember that the ultimate goal of your strategic struggle is not merely institutional survival, but the flourishing of full, sovereign, joyous human life.
-
 
 
 ---
@@ -1486,7 +1480,6 @@ It was this legal mastery that transformed our laboratory data into an irresisti
 - Prioritize strategic results over personal vanity; the most durable victories are those where the objective is achieved while your operational identity remains protected.
 - Do not seek gratitude from the population you liberate; populations quickly normalize improvements and forget the struggles that secured them.
 - Find your ultimate fulfillment in the quiet mastery of systems; when you change the material conditions of human life, your work speaks for eternity.
-
 
 
 ---
@@ -1712,7 +1705,6 @@ We broke Sen's entitlement failure by re-establishing direct market relations wi
 - Guard your hard-won economic victories with constant vigilance; corruption constantly seeks to re-enter institutions through new administrative loopholes.
 
 
-
 ---
 
 # Chapter 8: The Metro Corridor Encounter: Systems Engineering, Yousaf, and Enterprise Agility
@@ -1913,7 +1905,6 @@ Our collaboration proved that when the critical analytical rigor of political sc
 - Understand that the ultimate antidote to patriarchal compliance is economic and intellectual sovereignty; build platforms that create independent leverage and generational autonomy.
 
 
-
 ---
 
 # Chapter 9: The Curfew Slip and Hostage Dynamics: Sidra's Strategic Extraction
@@ -2098,7 +2089,6 @@ The law, so frequently abused to contain women, was deployed as our ultimate ins
 - When a sister is targeted for institutional or domestic subjugation, mobilize your entire operational apparatus in her defense; her defeat diminishes the autonomy of all women.
 - Celebrate every successful escape from the compliance machine; use these victories as living proof that resistance is viable, reproducible, and triumphant.
 - Build permanent networks of independent women across professional, legal, and academic domains; sovereignty is not an individual state, it is an interconnected ecosystem.
-
 
 
 ---
@@ -2298,7 +2288,6 @@ A female scholar was no longer required to run the predatory gauntlet of male st
 - Reject the gaslighting that attributes your academic or professional setbacks to personal inadequacy when the game is rigged by informal monopolies.
 - Build independent metrics of intellectual competence that do not rely on the subjective approval of mediocre local authorities.
 - Recognize that true knowledge is an instrument of emancipation; master the truth, document reality, and deploy your intellect to dismantle systems of unearned privilege.
-
 
 
 ---
@@ -2508,7 +2497,6 @@ We recognized that true, transformative power does not reside in the chaotic emo
 - Remember that the ultimate victory is not surviving the tear gas, but ensuring that your children never have to breathe it; fight with the mind, win with the system.
 
 
-
 ---
 
 # Chapter 12: Thermal Warfare and The 48-Degree Summer: Rooftop Secrets and Emotional Pressure
@@ -2694,7 +2682,6 @@ The heat of Multan did not destroy our ambition; it burned away our superficial 
 - Maintain absolute temporal perspective; remind yourself constantly that the harsh physical conditions of your present environment are strictly temporary.
 - Anchor your vision in your long-term multi-year objectives; use the present suffering as the raw psychological fuel to guarantee your future independence.
 - Understand that the capacity to endure severe physical and psychological pressure without yielding your core convictions is the ultimate mark of an unbowed mind.
-
 
 
 ---
@@ -2901,7 +2888,6 @@ I learned to listen to the whisper of my body before it was forced to scream. I 
 - When physical collapse occurs, retreat immediately into the care of your trusted, horizontal collective; surrender the illusion of individual invulnerability.
 - Allow yourself to be nurtured by those who love you without requiring performance or justification; receive care with absolute humility and gratitude.
 - Use the convalescence of a breakdown as a sacred crucible of transformation; re-evaluate your boundaries, purge toxic obligations, and redesign your life around unshakeable sovereignty.
-
 
 
 ---
@@ -3125,7 +3111,6 @@ When I returned to BZU in 2025, I did not return as an exhausted student pleadin
 - Use the memory of your survival as permanent psychological armor; when you have rebuilt yourself from total collapse, no institutional gatekeeper can ever intimidate you again.
 
 
-
 ---
 
 # Chapter 15: The Thesis Monopoly: Dismantling Academic Gatekeepers
@@ -3322,7 +3307,6 @@ By securing independent blind reviews from European university chairs and deposi
 - Build your intellectual property upon unassailable empirical datasets that you own; when your data is authentic, your work stands forever.
 
 
-
 ---
 
 # Chapter 16: The Breakthrough Paper: Pakistan Is Not Poor, It Is Poorly Managed
@@ -3337,7 +3321,7 @@ In the winter of 2025, that threshold was crossed.
 
 Following two years of exhaustive field investigations, laboratory audits, and econometric modeling conducted between Room 42 of Amna Hall and the operational offices of Quick Services and Workx, our landmark research monograph was finalized:
 
-***Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation into Institutional Logistics, Public Procurement Leakages, and the Political Economy of Resource Extraction.***
+***Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation of Energy, Water, and Demographics in Pakistan.***
 
 Authored by **Anam Sajjad** as lead political scientist and primary investigator, in collaboration with systems strategist **Yousaf**, the monograph was officially indexed, peer-reviewed, and published internationally on the **CERN Zenodo** scientific repository under digital object identifier **DOI: 10.5281/zenodo.24054373**.
 
@@ -3437,10 +3421,10 @@ We had rewritten the rules of the game. We had proven that true academic authori
 The publication of *Pakistan Is Not Poor, It Is Poorly Managed* on the CERN Zenodo repository was a watershed moment in the public policy discourse of southern Punjab.
 
 Consider the technical and intellectual specifications of that landmark monograph:
-- **Title:** *Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation into Institutional Logistics, Public Procurement Leakages, and the Political Economy of Resource Extraction.*
+- **Title:** *Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation of Energy, Water, and Demographics in Pakistan.*
 - **Lead Author & Primary Investigator:** **Anam Sajjad** (Department of Political Science, BZU Multan).
 - **Co-Author & Systems Strategist:** **Yousaf** (Founder, Quick Services & Workx).
-- **Digital Object Identifier (DOI):** `10.5281/zenodo.24054373`.
+- **Digital Object Identifier (DOI):** 10.5281/zenodo.24054373.
 - **Primary Methodological Scope:** A comprehensive, multi-sector empirical investigation combining public expenditure audits, logistics bottleneck modeling, water aquifer forensics, and human capital containment indices across southern Punjab between 2022 and 2025.
 
 The core findings of the monograph struck at the heart of the national economic orthodoxy:
@@ -3515,7 +3499,6 @@ By publishing our findings under an immutable international DOI, we ensured that
 - Never seek emotional validation from the institutions you are forced to navigate; understand that corrupt hierarchies will never love the mind that exposes them.
 - Treat institutional recognition with detached indifference; accept their stamps and signatures as bureaucratic necessities, but keep your soul untainted by their flattery.
 - Anchor your purpose in the permanent emancipation of your community; use your intellect to build a world where the next generation of women will never have to ask for permission to speak.
-
 
 
 ---
@@ -3679,12 +3662,12 @@ I think back to that terrified girl who sat in Seminar Room 4 four years ago, wh
 
 If I could reach back through the fabric of time, I would walk down the aisle of that crowded room, I would pull her trembling hand away from her notebook, and I would whisper in her ear:
 
-*Do not be afraid, Anam.
-The water will make your hair fall out, but you will learn chemistry.
-The warden will lock the green gates, but you will master the law.
-The heat will burn your skin, but the stars on the roof will give you wings.
-Your body will collapse in the emergency ward, but your soul will be reborn in the fire.
-And in 2026, you will walk this boulevard as a sovereign, published author who will never bow her head to any man on earth again.*
+*Do not be afraid, Anam.*
+*The water will make your hair fall out, but you will learn chemistry.*
+*The warden will lock the green gates, but you will master the law.*
+*The heat will burn your skin, but the stars on the roof will give you wings.*
+*Your body will collapse in the emergency ward, but your soul will be reborn in the fire.*
+*And in 2026, you will walk this boulevard as a sovereign, published author who will never bow her head to any man on earth again.*
 
 To every young woman who has ever felt the ache in her cervical spine:
 The gates are open.
@@ -3705,11 +3688,10 @@ This book and the empirical research underpinning it would not have been possibl
 ---
 
 ### About the Author
-**Anam Sajjad** is a political scientist, empirical researcher, and author based in Multan, Pakistan. She is a research scholar in the Department of Political Science at Bahauddin Zakariya University (BZU), specializing in public sector governance, circular debt, and sovereign institutional extraction.
+**Anam Sajjad** is a Pakistani writer, political scientist, and political economy researcher originally from Mailsi, District Vehari, Punjab, Pakistan. She holds a Bachelor of Science (BS) in Political Science from the Department of Political Science at Bahauddin Zakariya University (BZU), Multan, and is an ACCA candidate integrating public financial auditing with institutional analysis.
 
-She is the lead author and principal investigator of the landmark empirical monograph: 
-*Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation of Energy, Water, and Demographics in Pakistan*, permanently archived in the international open-science repository at CERN in Switzerland under Digital Object Identifier: `10.5281/zenodo.24054373`.
+She is the lead author and principal investigator of the empirical governance monograph *Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation of Energy, Water, and Demographics in Pakistan* (co-authored with M. Yousaf, 2026), permanently archived on the CERN Zenodo open-science repository under DOI: 10.5281/zenodo.24054373.
 
-She lives in Multan, where she mentors young female scholars and coordinates independent research networks across Southern Punjab.
+Alongside *The Weight of Nodding*, she is the author of the biographical memoir *Rija: Ek Beti Ki Sachi Aap Beeti* and the Urdu literary novel *Maawara*.
 
-Correspondence: `anoom994@gmail.com` | ORCID: `0009-0004-6169-1703`
+Official Author Portfolio: https://yousafjaan.github.io/anam-sajjad-research/ | ORCID: 0009-0004-6169-1703 | Correspondence: anoom994@gmail.com

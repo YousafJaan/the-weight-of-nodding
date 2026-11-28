@@ -1,0 +1,20 @@
+# Dependencies & Python
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment & credentials
+.env
+.env.local
+*.key
+*.pem
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temp / Office locks
+*.tmp
+~$*

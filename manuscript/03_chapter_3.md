@@ -158,7 +158,7 @@ This administrative overreach was sustained through the complicity of the judici
 
 When parents enrolled their daughters in public universities, the administration required them to sign an adhesion contract: an unnegotiable legal waiver granting the university *in loco parentis* (in place of a parent) authority over the student's personal conduct and mobility.
 
-In constitutional law, an adhesion contract that forces a citizen to surrender their fundamental fundamental rights is legally void (*void ab initio*). Yet because poor rural families lacked the financial and legal resources to challenge the university in the High Court, the administration operated with absolute impunity.
+In constitutional law, an adhesion contract that forces a citizen to surrender their fundamental rights is legally void (*void ab initio*). Yet because poor rural families lacked the financial and legal resources to challenge the university in the High Court, the administration operated with absolute impunity.
 
 In Room 42, we recognized that the green gate was not a legal boundary; it was a paper tiger that derived its power entirely from the ignorance and isolation of the student body. By bringing High Court attorneys onto the campus during Sidra's extraction, we forced the administration to confront its own constitutional illegality, proving that the moment the light of real jurisprudence enters the room, administrative tyranny collapses in panic.
 

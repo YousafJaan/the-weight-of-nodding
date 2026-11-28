@@ -60,6 +60,7 @@
   // Initialize Application
   function init() {
     applyStyles();
+    hydrateMetadata();
     renderTOC();
     renderProtocolsTab();
     setupEventListeners();
@@ -69,6 +70,26 @@
       : 0;
 
     loadChapter(initialIdx, false);
+  }
+
+  // Sync UI counters with BOOK_METADATA
+  function hydrateMetadata() {
+    if (typeof BOOK_METADATA === 'undefined') return;
+    const wordsText = BOOK_METADATA.totalWords ? `${BOOK_METADATA.totalWords.toLocaleString()} Words` : '';
+    const pagesText = BOOK_METADATA.totalPages ? `${BOOK_METADATA.totalPages} Pages (6x9 Trade)` : '';
+    const chaptersText = BOOK_METADATA.totalChapters ? `${BOOK_METADATA.totalChapters} Chapters` : '';
+
+    const metaWords = document.getElementById('meta-total-words');
+    const metaPages = document.getElementById('meta-total-pages');
+    const metaChapters = document.getElementById('meta-total-chapters');
+    const drawerSub = document.getElementById('drawer-sub-stats');
+    const pdfDlLabel = document.getElementById('pdf-dl-label');
+
+    if (metaWords && wordsText) metaWords.textContent = wordsText;
+    if (metaPages && pagesText) metaPages.textContent = pagesText;
+    if (metaChapters && chaptersText) metaChapters.textContent = chaptersText;
+    if (drawerSub && chaptersText && wordsText) drawerSub.textContent = `${chaptersText} · ${wordsText}`;
+    if (pdfDlLabel && BOOK_METADATA.totalPages) pdfDlLabel.textContent = `Print PDF (${BOOK_METADATA.totalPages} Pages)`;
   }
 
   // Apply Theme & Font Styles
@@ -208,6 +229,8 @@
     }
 
     const cleanQuery = query.trim().toLowerCase();
+    const safeClean = cleanQuery.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const escapedQuery = safeClean.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const matches = [];
 
     BOOK_DATA.forEach((chapter, chIdx) => {
@@ -227,8 +250,9 @@
           if (start > 0) snippet = '...' + snippet;
           if (end < text.length) snippet = snippet + '...';
 
-          const regex = new RegExp(`(${cleanQuery})`, 'gi');
-          const highlighted = snippet.replace(regex, '<mark>$1</mark>');
+          const regex = new RegExp(`(${escapedQuery})`, 'gi');
+          const safeSnippet = snippet.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const highlighted = safeSnippet.replace(regex, '<mark>$1</mark>');
 
           matches.push({
             chIdx: chIdx,
@@ -241,7 +265,8 @@
     });
 
     if (matches.length === 0) {
-      searchResults.innerHTML = `<p class="search-empty">No results found for "${query}".</p>`;
+      const safeQuery = query.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      searchResults.innerHTML = `<p class="search-empty">No results found for "${safeQuery}".</p>`;
       return;
     }
 

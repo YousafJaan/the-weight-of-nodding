@@ -157,12 +157,12 @@ I think back to that terrified girl who sat in Seminar Room 4 four years ago, wh
 
 If I could reach back through the fabric of time, I would walk down the aisle of that crowded room, I would pull her trembling hand away from her notebook, and I would whisper in her ear:
 
-*Do not be afraid, Anam.
-The water will make your hair fall out, but you will learn chemistry.
-The warden will lock the green gates, but you will master the law.
-The heat will burn your skin, but the stars on the roof will give you wings.
-Your body will collapse in the emergency ward, but your soul will be reborn in the fire.
-And in 2026, you will walk this boulevard as a sovereign, published author who will never bow her head to any man on earth again.*
+*Do not be afraid, Anam.*
+*The water will make your hair fall out, but you will learn chemistry.*
+*The warden will lock the green gates, but you will master the law.*
+*The heat will burn your skin, but the stars on the roof will give you wings.*
+*Your body will collapse in the emergency ward, but your soul will be reborn in the fire.*
+*And in 2026, you will walk this boulevard as a sovereign, published author who will never bow her head to any man on earth again.*
 
 To every young woman who has ever felt the ache in her cervical spine:
 The gates are open.

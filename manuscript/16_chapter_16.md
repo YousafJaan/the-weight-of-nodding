@@ -10,7 +10,7 @@ In the winter of 2025, that threshold was crossed.
 
 Following two years of exhaustive field investigations, laboratory audits, and econometric modeling conducted between Room 42 of Amna Hall and the operational offices of Quick Services and Workx, our landmark research monograph was finalized:
 
-***Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation into Institutional Logistics, Public Procurement Leakages, and the Political Economy of Resource Extraction.***
+***Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation of Energy, Water, and Demographics in Pakistan.***
 
 Authored by **Anam Sajjad** as lead political scientist and primary investigator, in collaboration with systems strategist **Yousaf**, the monograph was officially indexed, peer-reviewed, and published internationally on the **CERN Zenodo** scientific repository under digital object identifier **DOI: 10.5281/zenodo.24054373**.
 
@@ -110,10 +110,10 @@ We had rewritten the rules of the game. We had proven that true academic authori
 The publication of *Pakistan Is Not Poor, It Is Poorly Managed* on the CERN Zenodo repository was a watershed moment in the public policy discourse of southern Punjab.
 
 Consider the technical and intellectual specifications of that landmark monograph:
-- **Title:** *Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation into Institutional Logistics, Public Procurement Leakages, and the Political Economy of Resource Extraction.*
+- **Title:** *Pakistan Is Not Poor, It Is Poorly Managed: An Empirical Investigation of Energy, Water, and Demographics in Pakistan.*
 - **Lead Author & Primary Investigator:** **Anam Sajjad** (Department of Political Science, BZU Multan).
 - **Co-Author & Systems Strategist:** **Yousaf** (Founder, Quick Services & Workx).
-- **Digital Object Identifier (DOI):** `10.5281/zenodo.24054373`.
+- **Digital Object Identifier (DOI):** 10.5281/zenodo.24054373.
 - **Primary Methodological Scope:** A comprehensive, multi-sector empirical investigation combining public expenditure audits, logistics bottleneck modeling, water aquifer forensics, and human capital containment indices across southern Punjab between 2022 and 2025.
 
 The core findings of the monograph struck at the heart of the national economic orthodoxy:

@@ -134,40 +134,40 @@ def get_front_and_back_text(chapters: List[Chapter]) -> Dict[str, object]:
     ]
     also_by = [
         ("Empirical Monograph", PAPER_TITLE, f"Co-authored with M. Yousaf (2026) | CERN Zenodo DOI: {PAPER_DOI}"),
-        ("Narrative Memoir", "Rija: Ek Beti Ki Sachi Aap Beeti", "Chronicle of female educational aspiration in Southern Punjab (Urdu & English editions)"),
-        ("Urdu Literary Novel", "Maawara", "A philosophical Urdu novel on alienation and self-determination"),
+        ("Narrative Memoir", "Rija: Ek Beti Ki Sachi Aap Beeti", "True story of a daughter fighting for education in southern Punjab (Urdu & English editions)"),
+        ("Urdu Literary Novel", "Maawara", "A thoughtful Urdu novel about loneliness, truth, and finding your own voice"),
     ]
     dedication_stanzas = [
-        "To the young women of Southern Punjab,\nwho drag heavy green tin trunks across the burning gravel of Bosan Road;",
-        "To my seven sisters of Room 42:\nAqsa, Anza, Saba, Momina, Sidra, Iqra, and Palwasha,\nwho proved that when women stand together in the dark, no iron gate can hold them;",
-        "To Yousaf and the team at Quick Services and Workx,\nwho taught me that verified arithmetic is the ultimate weapon against institutional decay;",
-        "And to my father,\nwho worked thirty-four years with ink-stained hands in government offices so his daughter could enter the doors of higher education:",
+        "To the young women of southern Punjab,\nwho drag heavy green tin trunks across the burning gravel of Bosan Road;",
+        "To my sisters of Room 42:\nSara, Aqsa, Anza, Saba, Momina, Sidra, Palwasha, and Iqra,\nwho proved that when women stand together in the dark, no iron gate can hold them;",
+        "To Yousaf and the team at Quick Services and Workx,\nwho taught me that honest numbers and careful systems are the strongest answer to broken offices;",
+        "And to my father, Sajjad Sahib,\nwho worked thirty-four years with ink-stained hands in government offices so his daughter could walk through university gates:",
         "This book is your mirror.\nKeep your head high. We will never nod again.",
     ]
     preface_paras = [
-        "I began writing this book on a freezing night in February 2024, sitting on an iron cot in Room 42 of Amna Hall at Bahauddin Zakariya University in Multan.",
-        "My hands were shaking from the lingering effects of an undiagnosed neurological breakdown: a physical collapse that forced me to take a one-year academic drop and spend months lying on rusted iron beds in Nishtar Hospital, listening to patriarchal doctors dismiss two years of systemic institutional exhaustion as female hysteria.",
-        "For two years, like thousands of young women across Pakistan, I had practiced the exhausting, soul-crushing art of reflexive agreement. I had nodded to corrupt hostel wardens who stole our food and maintenance budgets. I had nodded to arrogant professors who threatened our degrees if we questioned outdated dogmas. I had nodded to family elders who believed that a girl's only virtue is her silence.",
-        "I nodded until my body revolted.",
-        "The human body is not built to carry the burden of continuous lying. When your mouth is forbidden to speak the truth, your nervous system mounts a violent biological strike.",
-        "This book is the record of what happened when the nodding stopped.",
-        "It chronicles two years inside Amna Hall, our battles over sulfur bore water, food cartels, curfew registers, and campus tear gas. It documents how seven girls in a twelve-by-fourteen room formed an unbreakable garrison of mutual defense, how we rescued our sister Sidra from a forced marriage using an artist case and a Metro bus ticket, and how we rejected the commercial 5,000-rupee plagiarized thesis mills to produce an internationally indexed empirical study on sovereign debt and governance.",
-        "As of 2026, I walk Bosan Road as a scholar who no longer lowers her eyes.",
-        "Every chapter of this volume concludes with **The Strategist's Margin: Tactical Protocols for Daring Women**: the operational rules of power, institutional game theory, legal self-defense, and psychological boundary enforcement that every young woman needs to survive and prevail behind institutional enemy lines.",
-        "Do not let them buy your peace with your own silence.",
+        "I began drafting notes for this book on a freezing night in February 2024, sitting on a narrow iron cot inside Room 42 of Amna Hall at Bahauddin Zakariya University in Multan.",
+        "By that winter, my hands already trembled from months of hidden strain. Later in October 2024, my body finally gave out during a class presentation and landed me on a rusted emergency stretcher in Nishtar Hospital. Careless doctors brushed off two years of exhaustion as ordinary female stress, and I had to pause my degree for one full year to recover.",
+        "Like thousands of young women across Pakistan, I had spent years practicing the tiring habit of polite agreement. I nodded at corrupt hostel staff who wasted our food and building funds. I nodded at proud teachers who threatened our grades whenever we questioned old notes. I nodded at elders who believed a good daughter stays quiet.",
+        "I nodded until my own body refused to carry one more lie.",
+        "A human body cannot live forever under forced silence. When your voice is locked behind your teeth, your nerves eventually fight back to save you.",
+        "This book tells the true story of what happened when the nodding stopped.",
+        "It records our years inside Amna Hall, fighting salty bore water, bad mess food, strict gate passes, and campus tear gas. It shows how a small circle of sisters in one twelve-by-fourteen-foot room protected each other, how we helped Sidra escape a forced marriage with an artist case and a Metrobus ticket, and how we refused five-thousand-rupee copied theses to publish real open-access research on Pakistan's power, water, and youth economy.",
+        "In February 2026, I walked Bosan Road as a graduate and published writer who no longer lowers her eyes.",
+        "Every chapter ends with four practical rules for daring women. These clear steps cover calm speech under pressure, written proof, legal safety, and healthy personal limits inside tough rooms.",
+        "Never buy temporary peace by giving away your own mind.",
     ]
     ack_items = [
-        "**The Sisters of Room 42:** Aqsa, Anza, Saba, Momina, Sidra, Iqra, and Palwasha. You gave me safety when the world was dark. You held my hand when my fingers trembled. You proved that sisterhood in Pakistan is not a sentimental slogan; it is an impenetrable fortress.",
-        "**Yousaf & Quick Services / Workx:** To Yousaf, co-researcher, operational architect, and founder of Workx and Quick Services. Thank you for holding my work to the highest standards of data engineering, for opening your enterprise databases, for auditing every regression model, and for being the first peer who refused to let me nod. Quick Services stands as an example of what ethical, high-integrity enterprise problem-solving can accomplish in a broken economy.",
-        "**Dr. Nabila (Department of Chemistry, BZU):** For providing the objective spectrophotometric analysis of Multan's groundwater that gave us the empirical proof of environmental contamination.",
-        "**Miss Rubina Malik, Advocate High Court:** For deploying the power of constitutional law to protect our sister Sidra from patriarchal abduction.",
-        "**My Father, Sajjad Sahib:** For thirty-four years of quiet, honest labor, and for having the courage to stand beside his daughter when she refused to bow.",
+        "**The Sisters of Room 42:** Sara, Aqsa, Anza, Saba, Momina, Sidra, Palwasha, and Iqra. You gave me safety when nights felt dark. You held my hand when my fingers shook. You proved that true sisterhood in Pakistan is not an empty dream; it is a real shield.",
+        "**Yousaf and Quick Services / Workx:** To Yousaf, co-author, systems engineer, and co-founder of Workx and Quick Services. Thank you for demanding verified numbers on every page, opening clean workflows, auditing every spreadsheet and script, and being the first colleague who refused to let me nod. Quick Services shows what honest, skilled problem-solving can build in Pakistan.",
+        "**Dr. Nabila (Department of Chemistry, BZU):** For running careful laboratory tests on Multan's hostel water and giving us clear scientific proof we could stand behind.",
+        "**Miss Rubina Malik, Advocate High Court:** For bringing constitutional law and steady courage forward to protect our sister Sidra from being forced out of university.",
+        "**My Father, Sajjad Sahib:** For thirty-four years of honest office work, and for standing firmly beside his daughter when she chose truth over empty silence.",
     ]
     about_paras = [
-        "**Anam Sajjad** is a Pakistani writer, political scientist, and political economy researcher originally from Mailsi, District Vehari, Punjab, Pakistan. She holds a Bachelor of Science (BS) in Political Science from the Department of Political Science at Bahauddin Zakariya University (BZU), Multan, and is an ACCA candidate integrating public financial auditing with institutional analysis.",
-        f"She is the lead author and principal investigator of the empirical governance monograph *{PAPER_TITLE}* (co-authored with M. Yousaf, 2026), permanently archived on the CERN Zenodo open-science repository under DOI: {PAPER_DOI}.",
-        "Alongside *The Weight of Nodding*, she is the author of the biographical memoir *Rija: Ek Beti Ki Sachi Aap Beeti* and the Urdu literary novel *Maawara*.",
-        f"Official Author Portfolio: {PORTFOLIO_URL} | ORCID: {AUTHOR_ORCID} | Correspondence: {AUTHOR_EMAIL}",
+        "**Anam Sajjad** is a Pakistani writer and political economy researcher from Mailsi, District Vehari, Punjab, Pakistan. She holds a BS in Political Science from the Department of Political Science at Bahauddin Zakariya University (BZU), Multan, and is an ACCA candidate connecting public financial auditing with real governance reform.",
+        f"She is the lead author of *{PAPER_TITLE}* (co-authored with M. Yousaf, 2026), permanently archived on the CERN Zenodo open-science library under DOI: {PAPER_DOI}.",
+        "Alongside *The Weight of Nodding*, she wrote the memoir *Rija: Ek Beti Ki Sachi Aap Beeti* and the Urdu literary novel *Maawara*.",
+        f"Official Author Portfolio: {PORTFOLIO_URL} | ORCID: {AUTHOR_ORCID} | Email: {AUTHOR_EMAIL}",
     ]
     return {
         "toc_lines": toc_lines,
@@ -196,7 +196,7 @@ def compile_full_manuscript(chapters: List[Chapter]) -> int:
             "",
             "### Copyright & Publication Notice",
             f"**{BOOK_TITLE}: {BOOK_SUBTITLE}**  ",
-            "Copyright © 2024–2026 by Anam Sajjad. All rights reserved.  ",
+            "Copyright © 2024-2026 by Anam Sajjad. All rights reserved.  ",
             "Definitive Expanded Edition: November 2026. Published in Multan and Islamabad, Pakistan.  ",
             "Academic Affiliation: Department of Political Science, Bahauddin Zakariya University, Bosan Road, Multan 60800, Punjab, Pakistan.  ",
             f"Author Correspondence: {AUTHOR_EMAIL} | ORCID: {AUTHOR_ORCID} | Official Portfolio: {PORTFOLIO_URL}  ",
@@ -224,8 +224,6 @@ def compile_full_manuscript(chapters: List[Chapter]) -> int:
             "---",
         ]
     )
-    # Use clean hyphen in Copyright range only? Keep strict zero em/en dashes!
-    front = front.replace("2024–2026", "2024-2026")
 
     back = "\n".join(
         [
@@ -294,18 +292,10 @@ def _draw_wrapped_centered(
 
 def generate_cover_images() -> None:
     """Create 1600x2400 print/eBook cover and 1200x630 Open Graph preview image."""
-    # 1. Portrait 1600x2400 eBook / Display Cover
+    # 1. Portrait 1600x2400 eBook / Display Cover (crisp flat matte surface)
     w, h = 1600, 2400
     img = Image.new("RGB", (w, h), (16, 33, 60))
     draw = ImageDraw.Draw(img)
-
-    # Subtle vertical tone gradient
-    for y in range(h):
-        t = y / (h - 1)
-        r = int(14 + 12 * (1 - abs(2 * t - 1)))
-        g = int(28 + 18 * (1 - abs(2 * t - 1)))
-        b = int(52 + 28 * (1 - abs(2 * t - 1)))
-        draw.line([(0, y), (w, y)], fill=(r, g, b))
 
     gold = (204, 166, 84)
     cream = (247, 242, 230)
@@ -368,16 +358,10 @@ def generate_cover_images() -> None:
 
     img.save(COVER_PATH, "JPEG", quality=94)
 
-    # 2. Landscape 1200x630 Open Graph Social Image
+    # 2. Landscape 1200x630 Open Graph Social Image (crisp flat matte surface)
     ow, oh = 1200, 630
     og = Image.new("RGB", (ow, oh), (16, 33, 60))
     od = ImageDraw.Draw(og)
-    for y in range(oh):
-        t = y / (oh - 1)
-        r = int(14 + 10 * (1 - abs(2 * t - 1)))
-        g = int(28 + 16 * (1 - abs(2 * t - 1)))
-        b = int(52 + 24 * (1 - abs(2 * t - 1)))
-        od.line([(0, y), (ow, y)], fill=(r, g, b))
     od.rectangle([32, 32, ow - 32, oh - 32], outline=gold, width=2)
     od.rectangle([44, 44, ow - 44, oh - 44], outline=(110, 128, 156), width=1)
 
@@ -718,10 +702,15 @@ def _render_markdown_body(doc: Document, md_text: str) -> None:
             r_badge.font.bold = True
             r_badge.font.color.rgb = GOLD_ACCENT
 
+            margin_subtitle = (
+                line.split(":", 1)[1].strip()
+                if ":" in line
+                else "Tactical Protocols for Daring Women"
+            )
             cp1 = cell.add_paragraph()
             cp1.paragraph_format.space_after = Pt(4.5)
             cp1.paragraph_format.keep_with_next = True
-            r_sub = cp1.add_run("Tactical Protocols for Daring Women")
+            r_sub = cp1.add_run(margin_subtitle)
             r_sub.font.name = "Georgia"
             r_sub.font.size = Pt(10.8)
             r_sub.font.bold = True
@@ -1187,12 +1176,14 @@ def _int_to_roman(n: int) -> str:
 def resolve_toc_pages(pdf_path: str, chapters: List[Chapter]) -> Tuple[Dict[str, str], int]:
     """Read actual printed page numbers for every TOC entry from Pass 1 PDF."""
     reader = pypdf.PdfReader(pdf_path)
-    page_texts = [p.extract_text() or "" for p in reader.pages]
+    page_texts = [re.sub(r"\s+", " ", p.extract_text() or "") for p in reader.pages]
 
     # Locate Prologue opener (first body page = Arabic page 1) after TOC
+    prologue_part = chapters[0].part.upper()
+    prologue_snippet = chapters[0].title[:24]
     body_start_idx = None
     for idx, txt in enumerate(page_texts):
-        if idx >= 5 and "PROLOGUE" in txt and "The Anatomy of the Reflex" in txt:
+        if idx >= 5 and prologue_part in txt and prologue_snippet in txt:
             body_start_idx = idx
             break
     if body_start_idx is None:
@@ -1209,7 +1200,7 @@ def resolve_toc_pages(pdf_path: str, chapters: List[Chapter]) -> Tuple[Dict[str,
     search_from = body_start_idx
     for ch in chapters:
         part_upper = ch.part.upper()
-        title_snippet = ch.title[:28]
+        title_snippet = ch.title[:24]
         for idx in range(search_from, len(page_texts)):
             txt = page_texts[idx]
             if part_upper in txt and title_snippet in txt:
@@ -1292,11 +1283,16 @@ def markdown_to_html_fragment(md_text: str, web_mode: bool = True) -> str:
         elif line.startswith("### ") and "Strategist's Margin" in line:
             close_list()
             close_margin()
+            margin_subtitle = (
+                line.split(":", 1)[1].strip()
+                if ":" in line
+                else "Tactical Protocols for Daring Women"
+            )
             html_parts.append(
                 "<div class='strategist-margin-box'>"
                 "<div class='margin-header'>"
                 "<span class='margin-badge'>THE STRATEGIST'S MARGIN</span>"
-                "<h3>Tactical Protocols for Daring Women</h3>"
+                f"<h3>{html.escape(margin_subtitle)}</h3>"
                 "</div><div class='margin-body'>"
             )
             in_margin_box = True
